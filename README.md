@@ -11,3 +11,16 @@ https://www.hackerrank.com/profile/kit26dheekshith1
 
 Codeforces
 https://codeforces.com/profile/Dheekshith_sekar
+
+Problems Solved
+Platform	Problems Solved
+LeetCode	51
+CodeChef	169
+HackerRank	33
+Total	253
+
+🎯 Current Goal
+Solve 10 DSA problems daily
+Strengthen Python skills
+Reach 100 total solved problems
+Participate in coding contests
