@@ -14,10 +14,10 @@ https://codeforces.com/profile/Dheekshith_sekar
 
 Problems Solved
 Platform	Problems Solved
-LeetCode	111
-CodeChef	275
-HackerRank	81
-Total	467
+LeetCode	116
+CodeChef	281
+HackerRank	84
+Total	481
 
 🎯 Current Goal
 Solve 10 DSA problems daily
